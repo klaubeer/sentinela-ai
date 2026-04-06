@@ -1,4 +1,6 @@
-# 🛡️ O Sentinela 
+[English version here](README-EN.md)
+
+# 🛡️ O Sentinela
 
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.10+-blue?logo=python&logoColor=white" alt="Python"/>

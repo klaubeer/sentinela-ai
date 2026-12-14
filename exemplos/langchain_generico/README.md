@@ -16,5 +16,5 @@ chain.invoke(input, config={"callbacks": [handler]})
 ## Instalação
 
 ```bash
-pip install sentinela-ai[langchain]
+pip install "sentinela-ai[langchain] @ git+https://github.com/klaubeer/sentinela-ai.git#subdirectory=sdk"
 ```

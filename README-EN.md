@@ -65,7 +65,7 @@ Access: **https://sentinela.klauberfischer.online/**
 docker-compose up -d
 
 # 2. Install the SDK
-pip install sentinela-ai
+pip install git+https://github.com/klaubeer/sentinela-ai.git#subdirectory=sdk
 ```
 
 ```python

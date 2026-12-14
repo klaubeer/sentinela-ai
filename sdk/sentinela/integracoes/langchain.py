@@ -16,7 +16,8 @@ try:
     from langchain_core.outputs import LLMResult
 except ImportError as e:
     raise ImportError(
-        "Para usar a integração com LangChain, instale: pip install sentinela-ai[langchain]"
+        "Para usar a integração com LangChain, instale: "
+        "pip install 'sentinela-ai[langchain] @ git+https://github.com/klaubeer/sentinela-ai.git#subdirectory=sdk'"
     ) from e
 
 

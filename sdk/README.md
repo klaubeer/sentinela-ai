@@ -5,8 +5,8 @@ SDK Python para observabilidade e avaliação de LLMs em produção.
 ## Instalação
 
 ```bash
-pip install sentinela-ai
-pip install sentinela-ai[langchain]  # com suporte a LangChain
+pip install git+https://github.com/klaubeer/sentinela-ai.git#subdirectory=sdk
+pip install "sentinela-ai[langchain] @ git+https://github.com/klaubeer/sentinela-ai.git#subdirectory=sdk"  # com suporte a LangChain
 ```
 
 ## Uso básico

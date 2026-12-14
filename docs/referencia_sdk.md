@@ -3,10 +3,10 @@
 ## Instalação
 
 ```bash
-pip install sentinela-ai
+pip install git+https://github.com/klaubeer/sentinela-ai.git#subdirectory=sdk
 
 # Com suporte a LangChain:
-pip install sentinela-ai[langchain]
+pip install "sentinela-ai[langchain] @ git+https://github.com/klaubeer/sentinela-ai.git#subdirectory=sdk"
 ```
 
 ## Inicialização
